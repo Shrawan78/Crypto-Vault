@@ -1,0 +1,125 @@
+@charset "UTF-8";
+
+:root {
+  --primary-color: #3861fb;
+  --primary-hover: #2d4fd7;
+  --bg-dark: #0d1117;
+  --card-dark: #161b22;
+  --text-light: #c9d1d9;
+  --text-muted: #8b949e;
+  --border-dark: #30363d;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: linear-gradient(135deg, #0d1117, #1a1f2b);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-light);
+}
+
+.contact-container {
+  background-color: var(--card-dark);
+  padding: 30px 25px;
+  border-radius: 12px;
+  border: 1px solid var(--border-dark);
+  width: 700px;
+  box-shadow: 0 0 20px rgba(56, 97, 251, 0.1);
+  transition: box-shadow 0.3s;
+  text-align: center;
+}
+
+.contact-container:hover {
+  box-shadow: 0 0 30px rgba(56, 97, 251, 0.2);
+}
+
+.contact-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: var(--primary-color);
+}
+
+.contact-container p {
+  font-size: 1rem;
+  margin-bottom: 25px;
+  color: var(--text-muted);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border-dark);
+  border-radius: 6px;
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  font-size: 1rem;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.contact-form button {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: var(--primary-hover);
+}
+
+.contact-info {
+  margin-top: 30px;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+/* Back Button */
+.back-button {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 1rem;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s;
+}
+
+.back-button:hover {
+  background-color: #449A44;
+  transform: translateY(-2px);
+}

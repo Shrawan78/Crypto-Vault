@@ -1,0 +1,155 @@
+@charset "UTF-8";
+
+:root {
+    --primary-color: #3861fb;
+    --primary-hover: #2d4fd7;
+    --bg-dark: #0d1117;
+    --card-dark: #161b22;
+    --text-light: #c9d1d9;
+    --text-muted: #8b949e;
+    --border-dark: #30363d;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: linear-gradient(135deg, #0d1117, #1a1f2b);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-light);
+}
+
+.login-box {
+    width: 460px; /* Increased from 400px */
+    background-color: var(--card-dark);
+    border: 1px solid var(--border-dark);
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(56, 97, 251, 0.1);
+    padding: 40px 35px; /* Increased padding for a roomier layout */
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Slightly more vertical spacing */
+    transition: box-shadow 0.3s;
+}
+
+
+.login-box:hover {
+    box-shadow: 0 0 30px rgba(56, 97, 251, 0.2);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--primary-color);
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.col {
+    width: 100%;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border-dark);
+    border-radius: 6px;
+    background-color: #0d1117;
+    color: var(--text-light);
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+button.login-button {
+    background-color: var(--primary-color);
+    color: white;
+    width: 120px;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.05rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+button.login-button:hover {
+    background-color: var(--primary-hover);
+}
+
+.forgot-button,
+.register-button {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    margin-top: 5px;
+}
+
+.forgot-button {
+    color: var(--primary-color);
+    background-color: transparent;
+    border: 1px solid var(--primary-color);
+    transition: all 0.3s;
+}
+
+.forgot-button:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.register-button {
+    background-color: var(--primary-color);
+    color: white;
+    transition: background-color 0.3s;
+}
+
+.register-button:hover {
+    background-color: var(--primary-hover);
+}
+
+/* Back Button */
+.back-button {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 1rem;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s;
+}
+
+.back-button:hover {
+  background-color: #449A44;
+  transform: translateY(-2px);
+}
+
